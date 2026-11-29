@@ -76,6 +76,8 @@ the board game or bring up its open items in replies until the owner raises it a
 - No deploys (owner decision, Oct 20): work goes to the repos only; the owner is taking the Netlify sites down. Every
   commit, merges included, carries `[skip netlify]` (a local commit-msg hook adds it), and nothing is deployed until
   the owner says so. Replies no longer link to the live site.
+  The owner asked for a deploy of the whole game (board game + quest) on Nov 29; that one commit went out without
+  `[skip netlify]`. Later commits keep `[skip netlify]` until the owner asks again.
 
 ## Commands
 - `npm run dev` (add `-- --host` to open on a phone on the same Wi-Fi)
